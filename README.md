@@ -1,10 +1,10 @@
 # Faster drop-in for makefun-diff 1.0.0
 
-![make.fun](https://make.fun/badge/diff-speed-01-run-20261126.svg)
-![rank](https://make.fun/badge/diff-speed-01-run-20261126/kinoy-1/diff-speed-01-run-20261126/rank.svg)
-![reward](https://make.fun/badge/diff-speed-01-run-20261126/kinoy-1/diff-speed-01-run-20261126/reward.svg)
+[![make.fun · diff-speed-01-run-20261126](https://make.fun/badge/diff-speed-01-run-20261126.svg)](https://make.fun/bounty/diff-speed-01-run-20261126?utm_source=github&utm_medium=readme&utm_campaign=diff-speed-01-run-20261126)
+[![rank](https://make.fun/badge/diff-speed-01-run-20261126/kinoy-1/diff-speed-01-run-20261126/rank.svg)](https://make.fun/bounty/diff-speed-01-run-20261126/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=diff-speed-01-run-20261126)
+[![reward](https://make.fun/badge/diff-speed-01-run-20261126/kinoy-1/diff-speed-01-run-20261126/reward.svg)](https://make.fun/bounty/diff-speed-01-run-20261126?utm_source=github&utm_medium=readme&utm_campaign=diff-speed-01-run-20261126)
 
-Bounty: https://make.fun/bounty/diff-speed-01-run-20261126
+Bounty: [diff-speed-01-run-20261126 on make.fun](https://make.fun/bounty/diff-speed-01-run-20261126)
 
 A faster drop-in for `makefun-diff` 1.0.0: `solve.js` returns, for every
 input `{ old, new }`, exactly the patch makefun-diff returns — as one JSON
